@@ -1,0 +1,16 @@
+﻿# Virtual environment
+.venv/
+__pycache__/
+*.pyc
+
+# Model checkpoints
+models/
+artifacts/
+data/*.npz
+data/*.json
+data/*.mp4
+
+# Temporary / logs
+*.log
+*.tmp
+*.csv
